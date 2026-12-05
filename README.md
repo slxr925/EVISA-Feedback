@@ -40,3 +40,5 @@
 
 - **申请 TestFlight 内测**：发送邮件至 **[ranxu0925@gmail.com](mailto:ranxu0925@gmail.com)**
 - **功能建议 / 问题反馈**：欢迎直接在本仓库提交 **Issue** 或 **Pull Request**
+
+- **隐私政策**：[查看完整隐私政策](./PRIVACY.md)
